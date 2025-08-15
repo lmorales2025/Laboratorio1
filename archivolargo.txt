@@ -1,0 +1,173 @@
+cat > texto_prueba_grande.txt <<'EOF'
+# =========================================
+#  Archivo de práctica para grep
+#  Generado con IA — propósito didáctico
+#  Versión: 1.0  |  Autor: Estudiante
+#  Notas: contiene patrones variados para búsquedas
+# =========================================
+
+[METADATA]
+titulo = "Bitácora de un sistema de ejemplo"
+proyecto = "Demo-Log-Training"
+responsable = "Equipo Soporte"
+contacto = soporte.proyecto@example.com
+creado = 2025-08-12T19:55:00Z
+ambiente = "laboratorio"
+id_documento = REQ-2025-0001
+url = https://example.com/app
+hash = a1b2c3d4e5f60718293abcffeeddccbb
+licencia = "uso academico"
+
+# --- Usuarios ficticios (emails, nombres, teléfonos) ---
+usuario: Juan Pérez <juan.perez@example.com> tel: +503-2222-1111
+usuario: María Gómez <maria.gomez@example.org> tel: +503-2222-2222
+usuario: Luis Morales <luis.morales@example.net> tel: +503-2222-3333
+usuario: Ana López <ana.lopez@correo.dev> tel: +503-2222-4444
+usuario: soporte <helpdesk@empresa.local> tel: +503-2222-5555
+
+# --- Endpoints y direcciones ---
+api_base = https://api.example.com/v1
+servidor_app = 10.0.0.15
+servidor_db  = 10.0.1.20
+servidor_web = 192.168.0.80
+dns_primario = 1.1.1.1
+dns_secundario = 8.8.8.8
+gateway = 192.168.0.1
+mascara = 255.255.255.0
+
+# --- Estados HTTP (para pruebas) ---
+HTTP/1.1 200 OK
+HTTP/1.1 201 Created
+HTTP/1.1 202 Accepted
+HTTP/1.1 301 Moved Permanently
+HTTP/1.1 302 Found
+HTTP/1.1 400 Bad Request
+HTTP/1.1 401 Unauthorized
+HTTP/1.1 403 Forbidden
+HTTP/1.1 404 Not Found
+HTTP/1.1 408 Request Timeout
+HTTP/1.1 500 Internal Server Error
+HTTP/1.1 503 Service Unavailable
+
+# --- Marcas de tiempo (ISO 8601) ---
+2025-08-01T00:00:00Z
+2025-08-01T05:30:45Z
+2025-08-02T12:10:09-06:00
+2025-08-03 14:22:33
+2025-08-04T23:59:59Z
+2025-08-05T07:15:00+00:00
+
+# --- Líneas tipo log (INFO/WARN/ERROR/DEBUG) ---
+2025-08-01T00:00:00Z INFO  inicio del servicio web (pid=1201)
+2025-08-01T00:01:10Z INFO  escuchando en 0.0.0.0:8080
+2025-08-01T00:02:03Z WARN  latencia alta contra 10.0.1.20 (db)
+2025-08-01T00:03:55Z ERROR conexión rechazada a 192.168.0.80:443 (timeout)
+2025-08-01T00:05:01Z DEBUG caché vaciada manualmente por admin
+2025-08-01T00:07:42Z INFO  autenticación exitosa para juan.perez@example.com
+2025-08-01T00:08:10Z ERROR consulta fallida SELECT * FROM orders; código=23505
+2025-08-01T00:08:12Z WARN  intento de login sospechoso desde 203.0.113.9
+2025-08-01T00:09:20Z INFO  tarea programada finalizada en 2.34s
+2025-08-01T00:10:00Z ERROR límite de peticiones excedido, status=429
+2025-08-01T00:15:10Z INFO  rotación de logs completada (archivo=app.log.1)
+2025-08-01T00:20:30Z WARN  certificado próximo a expirar CN=example.com
+2025-08-01T00:22:00Z INFO  usuario ana.lopez@correo.dev cambió su contraseña
+2025-08-01T00:25:00Z ERROR 500 en /api/pago/crear, id=TX-9F3A, ip=10.0.0.15
+2025-08-01T00:30:00Z INFO  backup OK (sha256=9c1f8b3a)
+2025-08-01T00:33:33Z DEBUG métrica cpu=12% mem=38% iowait=1%
+2025-08-01T00:40:00Z WARN  espacio en disco < 10% en /var
+2025-08-01T00:45:10Z INFO  reintento de conexión al broker MQ
+2025-08-01T00:50:50Z ERROR permisos insuficientes para /etc/secure/policy
+
+# --- Texto libre (párrafos para búsquedas de palabras) ---
+La presente bitácora se usa para practicar búsquedas con grep sobre un archivo relativamente largo.  
+Incluye palabras repetidas como nube, nube, nube; así como términos técnicos: kernel, paquete, módulo, firewall.
+Cuando necesites probar *regex*, intenta buscar dígitos con patrones como [0-9]{2,}, o palabras completas con \bpalabra\b.
+Algunas líneas contienen acentos: canción, corazón, información, aplicación. Otras mezclan mayúsculas: SERVIDOR, servidor, Servidor.
+También hay términos de protocolos: HTTP, HTTPS, SMTP, IMAP y nombres de RFC: RFC5322, RFC791, RFC9110.
+Si necesitas líneas con la palabra exacta “coincidencia”, aquí va: coincidencia, coincidencias, COINCIDENCIA, Coincidencias.
+Para probar anclas de inicio y fin (^ y $), esta línea empieza con inicio y termina con fin.
+Buscamos a veces tokens como TOK-ABC-001, TOK-ABC-002, TOK-XYZ-999 para agrupar por prefijo.
+
+# --- Bloque repetido 1 (20 líneas con variaciones) ---
+BLOQUE1 L01 clave=K1 valor=v1 etiqueta=alpha
+BLOQUE1 L02 clave=K2 valor=v2 etiqueta=beta
+BLOQUE1 L03 clave=K3 valor=v3 etiqueta=gamma
+BLOQUE1 L04 clave=K4 valor=v4 etiqueta=delta
+BLOQUE1 L05 clave=K5 valor=v5 etiqueta=epsilon
+BLOQUE1 L06 clave=K6 valor=v6 etiqueta=zeta
+BLOQUE1 L07 clave=K7 valor=v7 etiqueta=eta
+BLOQUE1 L08 clave=K8 valor=v8 etiqueta=theta
+BLOQUE1 L09 clave=K9 valor=v9 etiqueta=iota
+BLOQUE1 L10 clave=K10 valor=v10 etiqueta=kappa
+BLOQUE1 L11 clave=K11 valor=v11 etiqueta=lambda
+BLOQUE1 L12 clave=K12 valor=v12 etiqueta=mu
+BLOQUE1 L13 clave=K13 valor=v13 etiqueta=nu
+BLOQUE1 L14 clave=K14 valor=v14 etiqueta=xi
+BLOQUE1 L15 clave=K15 valor=v15 etiqueta=omicron
+BLOQUE1 L16 clave=K16 valor=v16 etiqueta=pi
+BLOQUE1 L17 clave=K17 valor=v17 etiqueta=rho
+BLOQUE1 L18 clave=K18 valor=v18 etiqueta=sigma
+BLOQUE1 L19 clave=K19 valor=v19 etiqueta=tau
+BLOQUE1 L20 clave=K20 valor=v20 etiqueta=omega
+
+# --- Bloque repetido 2 (IPs y puertos) ---
+10.10.10.10:22 ssh abierto
+10.10.10.11:22 ssh abierto
+10.10.10.12:80 http abierto
+10.10.10.13:443 https abierto
+10.10.10.14:3306 mysql filtrado
+10.10.10.15:5432 postgres filtrado
+10.10.10.16:6379 redis abierto
+10.10.10.17:27017 mongo cerrado
+10.10.10.18:25 smtp filtrado
+10.10.10.19:53 dns abierto
+
+# --- Bloque repetido 3 (palabras para contar) ---
+manzana pera mango banano fresa
+manzana pera pera mango uva
+mango mango mango limón naranja
+fresa frambuesa arándano mora
+limón limón lima lima naranja
+sandía melón papaya piña
+kiwi durazno albaricoque cereza
+níspero guayaba maracuyá tamarindo
+coco dátil higo granada
+arándano uva uva uva
+
+# --- Fragmentos de “mensajes de correo” (cabeceras estilo RFC 5322) ---
+From: "Ejemplo Soporte" <helpdesk@empresa.local>
+To: "Usuario Final" <usuario.final@example.com>
+Date: 2025-08-06T08:00:00Z
+Subject: Aviso de mantenimiento
+Message-ID: <20250806.080000.abc123@empresa.local>
+Content-Type: text/plain; charset="utf-8"
+
+Estimado usuario,
+El sistema entrará en mantenimiento el 2025-08-10T02:00:00Z. 
+Gracias por su comprensión.
+-- Soporte
+
+From: "Ejemplo Ventas" <ventas@example.com>
+To: "Cliente" <cliente@example.com>
+Date: 2025-08-07T09:30:00Z
+Subject: Confirmación de pedido #ORD-2025-0007
+Message-ID: <20250807.093000.def456@empresa.local>
+Content-Type: text/plain; charset="utf-8"
+
+Su pedido ORD-2025-0007 fue procesado con éxito. Total: $199.99
+Para dudas, escriba a ventas@example.com
+-- Ventas
+
+# --- Pequeño CSV al final (para probar -E y -w) ---
+id,fecha,evento,estado,usuario
+1,2025-08-01T10:00:00Z,login,ok,juan.perez@example.com
+2,2025-08-01T10:05:00Z,login,fail,ana.lopez@correo.dev
+3,2025-08-01T10:10:00Z,descarga,ok,maria.gomez@example.org
+4,2025-08-01T10:15:00Z,pago,error,luis.morales@example.net
+5,2025-08-01T10:20:00Z,consulta,ok,helpdesk@empresa.local
+
+# --- Últimas líneas para anchors ($ y ^) ---
+INICIO-de-bloque
+contenido intermedio
+FIN-de-bloque
+EOF

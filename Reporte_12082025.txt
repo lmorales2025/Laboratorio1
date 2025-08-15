@@ -1,0 +1,4 @@
+nombres: Rei
+apellidos: Ayanami
+a-mail: reiayanamicz@gmail.com
+generado: 2025-08-12 19:36:33
